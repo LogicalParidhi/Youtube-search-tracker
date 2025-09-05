@@ -1,0 +1,206 @@
+/* =============================
+   General Styles
+============================= */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* =============================
+   Header
+============================= */
+.header {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header h2 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.search-box input {
+  border-radius: 20px 0 0 20px;
+}
+
+.search-box button {
+  border-radius: 0 20px 20px 0;
+}
+
+/* =============================
+   Sidebar
+============================= */
+.sidebar {
+  width: 220px;
+  background: #fff;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar .nav-link {
+  display: block;
+  padding: 10px 15px;
+  color: #333;
+  border-radius: 8px;
+  margin-bottom: 5px;
+  transition: background 0.2s;
+}
+
+.sidebar .nav-link:hover {
+  background: #f1f1f1;
+}
+
+/* For small screens */
+.sidebar.open {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  z-index: 2000;
+}
+
+/* =============================
+   Category Filter
+============================= */
+.category-filter {
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px 0;
+}
+
+.category-filter button {
+  border-radius: 20px;
+  padding: 5px 15px;
+  font-size: 14px;
+}
+
+.category-filter .active {
+  background: #000;
+  color: #fff;
+}
+
+/* =============================
+   Video Grid
+============================= */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.video-card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.video-card:hover {
+  transform: scale(1.03);
+}
+
+.video-thumbnail {
+  width: 100%;
+  height: 70px; /* fixed size for consistency */
+  background: #000;
+  flex-shrink: 0;
+}
+
+.video-thumbnail img,
+.video-thumbnail video {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+}
+
+.video-info {
+  padding: 10px;
+  flex-grow: 1; /* makes info stretch evenly */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.video-info h3 {
+  font-size: 16px;
+  margin: 0 0 5px;
+  line-height: 1.3em;
+  max-height: 2.6em;        /* 2 lines max */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.video-info p {
+  margin: 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.channel-avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* =============================
+   Upload Modal
+============================= */
+.modal-content {
+  border-radius: 15px;
+}
+
+.modal-header {
+  border-bottom: none;
+}
+
+.modal-footer {
+  border-top: none;
+}
+
+/* =============================
+   Responsive
+============================= */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .sidebar.open {
+    display: block;
+    width: 180px;
+  }
+
+  .search-box {
+    width: 100%;
+    margin-left: 10px;
+  }
+
+  .video-thumbnail {
+    height: 200px;
+  }
+}

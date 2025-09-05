@@ -1,0 +1,8 @@
+# Ignore uploaded binaries (keep folder, .htaccess and .gitkeep)
+uploads/*
+!uploads/.htaccess
+!uploads/.gitkeep
+
+# OS junk
+.DS_Store
+Thumbs.db

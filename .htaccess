@@ -1,0 +1,5 @@
+# Disable script execution inside uploads
+php_flag engine off
+RemoveHandler .php .phtml .php5 .php7 .php8
+Options -ExecCGI
+AddType text/plain .php .phtml .php5 .php7 .php8 .pl .py .cgi
